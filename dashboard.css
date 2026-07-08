@@ -1,0 +1,419 @@
+/*==================================================
+                GOOGLE FONT
+==================================================*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+/*==================================================
+                    RESET
+==================================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:#050816;
+    color:#fff;
+    overflow:hidden;
+}
+
+/*==================================================
+              BACKGROUND VIDEO
+==================================================*/
+
+.bg-video{
+    position:fixed;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:-2;
+}
+
+/*==================================================
+                  DARK OVERLAY
+==================================================*/
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+
+    background:
+    linear-gradient(
+        rgba(3,7,18,.78),
+        rgba(5,8,22,.82)
+    );
+
+    z-index:-1;
+}
+
+/*==================================================
+                  HERO SECTION
+==================================================*/
+
+.hero{
+
+    width:min(1100px,90%);
+    margin:auto;
+
+    min-height:100vh;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    animation:fadeUp .9s ease;
+}
+
+/*==================================================
+                     LOGO
+==================================================*/
+
+.hero h1{
+
+    font-size:4.5rem;
+
+    font-weight:800;
+
+    letter-spacing:6px;
+
+    margin-bottom:15px;
+
+    text-transform:uppercase;
+
+    text-shadow:
+        0 15px 45px rgba(0,0,0,.45);
+}
+
+/*==================================================
+                   TAGLINE
+==================================================*/
+
+.tagline{
+
+    font-size:1rem;
+
+    color:#60A5FA;
+
+    letter-spacing:3px;
+
+    text-transform:uppercase;
+
+    margin-bottom:25px;
+}
+
+/*==================================================
+                  MAIN HEADING
+==================================================*/
+
+.hero h2{
+
+    font-size:3.5rem;
+
+    max-width:900px;
+
+    line-height:1.2;
+
+    font-weight:700;
+
+    margin-bottom:45px;
+}
+
+/*==================================================
+                 PRIMARY BUTTON
+==================================================*/
+
+.generate-reel{
+
+    border:none;
+
+    outline:none;
+
+    padding:18px 55px;
+
+    border-radius:60px;
+
+    cursor:pointer;
+
+    color:#fff;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    background:
+        linear-gradient(
+            135deg,
+            #2563EB,
+            #3B82F6
+        );
+
+    transition:.35s ease;
+
+    box-shadow:
+        0 15px 35px rgba(37,99,235,.45);
+}
+
+.generate-reel:hover{
+
+    transform:
+        translateY(-5px)
+        scale(1.03);
+
+    box-shadow:
+        0 25px 60px rgba(37,99,235,.65);
+}
+
+/*==================================================
+                 TOOL SECTION
+==================================================*/
+
+.tool-section{
+
+    margin-top:60px;
+}
+
+.question{
+
+    font-size:1.25rem;
+
+    font-weight:600;
+
+    color:#E5E7EB;
+
+    margin-bottom:25px;
+}
+
+/*==================================================
+                 TOOL BUTTONS
+==================================================*/
+
+.tool-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+}
+
+.tool-buttons button{
+
+    width:180px;
+
+    height:150px;
+
+    border:none;
+
+    border-radius:22px;
+
+    cursor:pointer;
+
+    background:
+        rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+    border:
+        1px solid rgba(255,255,255,.15);
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    transition:.35s ease;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:12px;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,.25);
+}
+
+.tool-buttons button:hover{
+
+    transform:
+        translateY(-8px);
+
+    background:
+        rgba(37,99,235,.18);
+
+    border-color:#60A5FA;
+
+    box-shadow:
+        0 20px 45px rgba(37,99,235,.35);
+}
+
+/*==================================================
+                FREE PLAN BADGE
+==================================================*/
+
+.plan{
+
+    margin-top:55px;
+
+    padding:12px 30px;
+
+    border-radius:50px;
+
+    background:
+        rgba(255,255,255,.08);
+
+    backdrop-filter:blur(15px);
+
+    border:
+        1px solid rgba(255,255,255,.15);
+
+    color:#93C5FD;
+
+    font-size:17px;
+
+    font-weight:600;
+}
+
+/*==================================================
+                  GLOBAL BUTTONS
+==================================================*/
+
+button{
+
+    font-family:'Inter',sans-serif;
+}
+
+/*==================================================
+                   ANIMATION
+==================================================*/
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:
+            translateY(35px);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+            translateY(0);
+    }
+}
+
+/*==================================================
+                 RESPONSIVE
+==================================================*/
+
+@media(max-width:992px){
+
+.hero h1{
+
+    font-size:3.5rem;
+}
+
+.hero h2{
+
+    font-size:2.5rem;
+}
+
+.tool-buttons{
+
+    gap:18px;
+}
+
+.tool-buttons button{
+
+    width:170px;
+    height:140px;
+}
+
+}
+
+@media(max-width:768px){
+
+.hero{
+
+    width:92%;
+}
+
+.hero h1{
+
+    font-size:2.8rem;
+}
+
+.hero h2{
+
+    font-size:2rem;
+}
+
+.generate-reel{
+
+    width:100%;
+    max-width:340px;
+}
+
+.tool-buttons{
+
+    flex-direction:column;
+}
+
+.tool-buttons button{
+
+    width:100%;
+    max-width:320px;
+}
+
+.plan{
+
+    font-size:15px;
+}
+
+}
+
+@media(max-width:480px){
+
+.hero h1{
+
+    font-size:2.2rem;
+}
+
+.hero h2{
+
+    font-size:1.6rem;
+}
+
+.generate-reel{
+
+    font-size:16px;
+    padding:16px 28px;
+}
+
+}
