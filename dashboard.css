@@ -1,10 +1,11 @@
 /*==================================================
-                GOOGLE FONT
+            GOOGLE FONT
 ==================================================*/
+
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
 
 /*==================================================
-                    RESET
+                RESET
 ==================================================*/
 
 *{
@@ -21,11 +22,11 @@ body{
     font-family:'Inter',sans-serif;
     background:#050816;
     color:#fff;
-    overflow:hidden;
+    overflow-x:hidden;
 }
 
 /*==================================================
-              BACKGROUND VIDEO
+            BACKGROUND VIDEO
 ==================================================*/
 
 .bg-video{
@@ -37,276 +38,448 @@ body{
     z-index:-2;
 }
 
-/*==================================================
-                  DARK OVERLAY
-==================================================*/
-
-body::before{
-    content:"";
+.overlay{
     position:fixed;
     inset:0;
-
-    background:
-    linear-gradient(
-        rgba(3,7,18,.78),
-        rgba(5,8,22,.82)
-    );
-
+    background:linear-gradient(rgba(5,8,22,.82),rgba(5,8,22,.92));
     z-index:-1;
 }
 
 /*==================================================
-                  HERO SECTION
+            DASHBOARD
+==================================================*/
+
+.dashboard{
+
+    width:min(1200px,92%);
+
+    margin:auto;
+
+    padding:50px 0 80px;
+
+}
+
+/*==================================================
+                HERO
 ==================================================*/
 
 .hero{
 
-    width:min(1100px,90%);
-    margin:auto;
-
-    min-height:100vh;
-
-    display:flex;
-    flex-direction:column;
-
-    justify-content:center;
-    align-items:center;
-
     text-align:center;
 
-    animation:fadeUp .9s ease;
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(22px);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    border-radius:30px;
+
+    padding:60px;
+
+    box-shadow:0 25px 60px rgba(0,0,0,.45);
+
+    animation:fadeUp .8s ease;
 }
 
 /*==================================================
-                     LOGO
+                LOGO
 ==================================================*/
 
-.hero h1{
+.logo{
 
-    font-size:4.5rem;
+    font-size:4rem;
 
     font-weight:800;
 
-    letter-spacing:6px;
+    letter-spacing:8px;
 
     margin-bottom:15px;
 
-    text-transform:uppercase;
-
-    text-shadow:
-        0 15px 45px rgba(0,0,0,.45);
 }
 
 /*==================================================
-                   TAGLINE
+                SLOGAN
 ==================================================*/
 
-.tagline{
-
-    font-size:1rem;
+.slogan{
 
     color:#60A5FA;
 
-    letter-spacing:3px;
+    font-size:18px;
+
+    letter-spacing:4px;
 
     text-transform:uppercase;
 
     margin-bottom:25px;
+
 }
 
 /*==================================================
-                  MAIN HEADING
+            WELCOME USER
+==================================================*/
+
+#welcome-user{
+
+    font-size:20px;
+
+    color:#93C5FD;
+
+    margin-bottom:20px;
+
+    font-weight:600;
+
+}
+
+/*==================================================
+            HERO TITLE
 ==================================================*/
 
 .hero h2{
 
-    font-size:3.5rem;
+    font-size:3rem;
 
-    max-width:900px;
+    margin-bottom:20px;
 
-    line-height:1.2;
-
-    font-weight:700;
-
-    margin-bottom:45px;
 }
 
 /*==================================================
-                 PRIMARY BUTTON
+            DESCRIPTION
 ==================================================*/
 
-.generate-reel{
+.description{
+
+    max-width:700px;
+
+    margin:auto;
+
+    line-height:1.8;
+
+    color:#D1D5DB;
+
+    font-size:18px;
+
+}
+
+/*==================================================
+            PRIMARY BUTTON
+==================================================*/
+
+.primary-btn{
+
+    margin-top:40px;
+
+    padding:18px 50px;
 
     border:none;
-
-    outline:none;
-
-    padding:18px 55px;
 
     border-radius:60px;
 
     cursor:pointer;
 
-    color:#fff;
-
     font-size:18px;
 
     font-weight:700;
 
-    background:
-        linear-gradient(
-            135deg,
-            #2563EB,
-            #3B82F6
-        );
+    color:white;
 
-    transition:.35s ease;
+    background:linear-gradient(135deg,#2563EB,#3B82F6);
 
-    box-shadow:
-        0 15px 35px rgba(37,99,235,.45);
+    transition:.35s;
+
+    box-shadow:0 15px 40px rgba(37,99,235,.45);
+
 }
 
-.generate-reel:hover{
+.primary-btn:hover{
 
-    transform:
-        translateY(-5px)
-        scale(1.03);
+    transform:translateY(-5px);
 
-    box-shadow:
-        0 25px 60px rgba(37,99,235,.65);
+    box-shadow:0 25px 60px rgba(37,99,235,.65);
+
 }
 
 /*==================================================
-                 TOOL SECTION
+            SECTION
 ==================================================*/
 
-.tool-section{
+.section{
 
-    margin-top:60px;
+    margin-top:70px;
+
 }
 
-.question{
+.section h3{
 
-    font-size:1.25rem;
+    font-size:28px;
 
-    font-weight:600;
+    margin-bottom:30px;
 
-    color:#E5E7EB;
+    text-align:center;
 
-    margin-bottom:25px;
 }
-
 /*==================================================
-                 TOOL BUTTONS
+                CARD GRID
 ==================================================*/
 
-.tool-buttons{
+.card-grid{
 
-    display:flex;
+    display:grid;
 
-    justify-content:center;
-
-    align-items:center;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
 
     gap:25px;
 
-    flex-wrap:wrap;
-}
-
-.tool-buttons button{
-
-    width:180px;
-
-    height:150px;
-
-    border:none;
-
-    border-radius:22px;
-
-    cursor:pointer;
-
-    background:
-        rgba(255,255,255,.08);
-
-    backdrop-filter:blur(20px);
-
-    border:
-        1px solid rgba(255,255,255,.15);
-
-    color:white;
-
-    font-size:18px;
-
-    font-weight:600;
-
-    transition:.35s ease;
-
-    display:flex;
-
-    flex-direction:column;
-
-    justify-content:center;
-
-    align-items:center;
-
-    gap:12px;
-
-    box-shadow:
-        0 10px 30px rgba(0,0,0,.25);
-}
-
-.tool-buttons button:hover{
-
-    transform:
-        translateY(-8px);
-
-    background:
-        rgba(37,99,235,.18);
-
-    border-color:#60A5FA;
-
-    box-shadow:
-        0 20px 45px rgba(37,99,235,.35);
 }
 
 /*==================================================
-                FREE PLAN BADGE
+                TOOL CARD
+==================================================*/
+
+.tool-card{
+
+    background:rgba(255,255,255,.06);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    border-radius:24px;
+
+    padding:35px 25px;
+
+    text-align:center;
+
+    cursor:pointer;
+
+    transition:.35s ease;
+
+    box-shadow:0 10px 35px rgba(0,0,0,.25);
+
+}
+
+.tool-card:hover{
+
+    transform:translateY(-10px);
+
+    border-color:#3B82F6;
+
+    box-shadow:
+    0 20px 45px rgba(37,99,235,.35);
+
+}
+
+.icon{
+
+    font-size:55px;
+
+    margin-bottom:20px;
+
+}
+
+.tool-card h4{
+
+    font-size:22px;
+
+    margin-bottom:15px;
+
+}
+
+.tool-card p{
+
+    color:#D1D5DB;
+
+    line-height:1.6;
+
+    font-size:15px;
+
+}
+
+.tool-card span{
+
+    display:inline-block;
+
+    margin-top:18px;
+
+    padding:8px 18px;
+
+    border-radius:30px;
+
+    background:rgba(59,130,246,.18);
+
+    color:#93C5FD;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+/*==================================================
+            ACTIVE CARD
+==================================================*/
+
+.active{
+
+    cursor:pointer;
+
+}
+
+.active:hover{
+
+    background:rgba(37,99,235,.18);
+
+}
+
+/*==================================================
+            DISABLED CARD
+==================================================*/
+
+.disabled{
+
+    opacity:.65;
+
+    cursor:not-allowed;
+
+}
+
+.disabled:hover{
+
+    transform:none;
+
+    border-color:rgba(255,255,255,.12);
+
+    box-shadow:0 10px 35px rgba(0,0,0,.25);
+
+}
+
+/*==================================================
+            BETA CARD
+==================================================*/
+
+.beta-card{
+
+    margin-top:70px;
+
+    background:rgba(255,255,255,.06);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    backdrop-filter:blur(20px);
+
+    border-radius:30px;
+
+    padding:40px;
+
+    text-align:center;
+
+}
+
+.beta-card h3{
+
+    font-size:30px;
+
+    margin-bottom:18px;
+
+}
+
+.beta-card p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    line-height:1.8;
+
+    color:#D1D5DB;
+
+}
+
+/*==================================================
+                PLAN
 ==================================================*/
 
 .plan{
 
-    margin-top:55px;
+    margin:30px auto 0;
 
-    padding:12px 30px;
+    width:fit-content;
+
+    padding:12px 28px;
+
+    border-radius:40px;
+
+    background:linear-gradient(135deg,#2563EB,#3B82F6);
+
+    font-weight:700;
+
+}
+
+/*==================================================
+            LOGOUT BUTTON
+==================================================*/
+
+#logout-btn{
+
+    display:block;
+
+    margin:45px auto;
+
+    padding:16px 45px;
+
+    border:none;
 
     border-radius:50px;
 
-    background:
-        rgba(255,255,255,.08);
+    background:#EF4444;
 
-    backdrop-filter:blur(15px);
-
-    border:
-        1px solid rgba(255,255,255,.15);
-
-    color:#93C5FD;
+    color:white;
 
     font-size:17px;
 
-    font-weight:600;
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#logout-btn:hover{
+
+    background:#DC2626;
+
+    transform:translateY(-4px);
+
 }
 
 /*==================================================
-                  GLOBAL BUTTONS
+            SCROLLBAR
 ==================================================*/
 
-button{
+::-webkit-scrollbar{
 
-    font-family:'Inter',sans-serif;
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2563EB;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#0B1120;
+
 }
 
 /*==================================================
-                   ANIMATION
+            ANIMATION
 ==================================================*/
 
 @keyframes fadeUp{
@@ -315,105 +488,142 @@ button{
 
         opacity:0;
 
-        transform:
-            translateY(35px);
+        transform:translateY(35px);
+
     }
 
     to{
 
         opacity:1;
 
-        transform:
-            translateY(0);
+        transform:translateY(0);
+
     }
+
 }
 
 /*==================================================
-                 RESPONSIVE
+            RESPONSIVE
 ==================================================*/
 
 @media(max-width:992px){
 
-.hero h1{
+.logo{
 
-    font-size:3.5rem;
+    font-size:3rem;
+
+    letter-spacing:5px;
+
+}
+
+.hero{
+
+    padding:40px;
+
 }
 
 .hero h2{
 
-    font-size:2.5rem;
-}
+    font-size:2.3rem;
 
-.tool-buttons{
-
-    gap:18px;
-}
-
-.tool-buttons button{
-
-    width:170px;
-    height:140px;
 }
 
 }
 
 @media(max-width:768px){
 
-.hero{
+.dashboard{
 
-    width:92%;
+    width:94%;
+
 }
 
-.hero h1{
+.hero{
 
-    font-size:2.8rem;
+    padding:30px 22px;
+
+}
+
+.logo{
+
+    font-size:2.3rem;
+
+    letter-spacing:3px;
+
+}
+
+.slogan{
+
+    font-size:15px;
+
+    letter-spacing:2px;
+
 }
 
 .hero h2{
 
-    font-size:2rem;
+    font-size:1.9rem;
+
 }
 
-.generate-reel{
+.description{
+
+    font-size:16px;
+
+}
+
+.primary-btn{
 
     width:100%;
-    max-width:340px;
+
 }
 
-.tool-buttons{
+.card-grid{
 
-    flex-direction:column;
+    grid-template-columns:1fr;
+
 }
 
-.tool-buttons button{
+.beta-card{
 
-    width:100%;
-    max-width:320px;
-}
+    padding:30px 20px;
 
-.plan{
-
-    font-size:15px;
 }
 
 }
 
 @media(max-width:480px){
 
-.hero h1{
+.logo{
 
-    font-size:2.2rem;
+    font-size:2rem;
+
 }
 
 .hero h2{
 
     font-size:1.6rem;
+
 }
 
-.generate-reel{
+.primary-btn{
 
     font-size:16px;
-    padding:16px 28px;
+
+    padding:15px 25px;
+
+}
+
+.tool-card{
+
+    padding:28px 20px;
+
+}
+
+.icon{
+
+    font-size:45px;
+
 }
 
 }

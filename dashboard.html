@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BeginToCreate | AI Reel Generator</title>
+
+    <title>BeginToCreate | AI Workspace</title>
 
     <link rel="stylesheet" href="dashboard.css">
 </head>
@@ -16,62 +17,215 @@
         <source src="bg.mp4" type="video/mp4">
     </video>
 
-    <!-- Main Hero -->
-    <main class="hero">
-        
+    <!-- Dark Overlay -->
+    <div class="overlay"></div>
 
-        <!-- Logo -->
-        <h1>BEGINTOCREATE</h1>
+    <main class="dashboard">
 
-        <!-- Small Tagline -->
-        <p class="tagline">
-            Generate • Guide • Grow
-        </p>
+        <!-- Header -->
 
-        <!-- Main Heading -->
-        <h2>
-            Ready To Create Your Next AI Reel
-        </h2>
+        <header class="hero">
 
-        <!-- Primary CTA -->
-        <button class="generate-reel">
-            🚀 Create Your First Reel
-        </button>
+            <h1 class="logo">
+                BEGINTOCREATE
+            </h1>
 
-        <!-- Creation Tools -->
-        <section class="tool-section">
-
-            <p class="question">
-                What do you want to create today?
+            <p class="slogan">
+                Create Smarter. Grow Faster.
             </p>
 
-            <div class="tool-buttons">
+            <p id="welcome-user"></p>
 
-                <button>
-                    🎬
-                    <span>AI Reel</span>
-                </button>
+            <h2>
+                Your AI Creator Workspace 🚀
+            </h2>
 
-                <button>
-                    📝
-                    <span>AI Script</span>
-                </button>
+            <p class="description">
+                Build engaging reels, captions and content faster with AI.
+                More powerful creator tools are coming soon.
+            </p>
 
-                <button>
-                    📢
-                    <span>AI Caption</span>
-                </button>
+            <button
+                class="primary-btn"
+                onclick="window.location.href='createreel.html'">
+
+                🚀 Create Your First Reel
+
+            </button>
+
+        </header>
+
+        <!-- Available Tools -->
+
+        <section class="section">
+
+            <h3>
+                ✨ Available Tools
+            </h3>
+
+            <div class="card-grid">
+
+                <div
+                    class="tool-card active"
+                    onclick="window.location.href='createreel.html'">
+
+                    <div class="icon">🎬</div>
+
+                    <h4>AI Reel Generator</h4>
+
+                    <p>
+                        Plan and create engaging short-form content.
+                    </p>
+
+                </div>
+
+                <div
+                    class="tool-card active"
+                    onclick="window.location.href='captiongenerator.html'">
+
+                    <div class="icon">📢</div>
+
+                    <h4>AI Caption Generator</h4>
+
+                    <p>
+                        Generate captions that increase engagement.
+                    </p>
+
+                </div>
 
             </div>
 
         </section>
 
-        <!-- Plan Badge -->
-        <div class="plan">
-            🚀 You are using the <strong>Free Plan</strong>
-        </div>
+        <!-- Coming Soon -->
+
+        <section class="section">
+
+            <h3>
+                🚀 Coming Soon
+            </h3>
+
+            <div class="card-grid">
+
+                <div class="tool-card disabled">
+                    <div class="icon">📝</div>
+                    <h4>AI Script Generator</h4>
+                    <span>Coming Soon</span>
+                </div>
+
+                <div class="tool-card disabled">
+                    <div class="icon">#️⃣</div>
+                    <h4>AI Hashtag Generator</h4>
+                    <span>Coming Soon</span>
+                </div>
+
+                <div class="tool-card disabled">
+                    <div class="icon">💡</div>
+                    <h4>Content Ideas</h4>
+                    <span>Coming Soon</span>
+                </div>
+
+                <div class="tool-card disabled">
+                    <div class="icon">🖼️</div>
+                    <h4>Thumbnail Generator</h4>
+                    <span>Coming Soon</span>
+                </div>
+
+                <div class="tool-card disabled">
+                    <div class="icon">📅</div>
+                    <h4>Content Planner</h4>
+                    <span>Coming Soon</span>
+                </div>
+
+                <div class="tool-card disabled">
+                    <div class="icon">📊</div>
+                    <h4>Analytics</h4>
+                    <span>Coming Soon</span>
+                </div>
+
+                <div class="tool-card disabled">
+                    <div class="icon">🎙️</div>
+                    <h4>AI Voice Generator</h4>
+                    <span>Coming Soon</span>
+                </div>
+
+                <div class="tool-card disabled">
+                    <div class="icon">🤖</div>
+                    <h4>AI Assistant</h4>
+                    <span>Coming Soon</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Account -->
+
+        <section class="section">
+
+            <h3>
+                👤 Account
+            </h3>
+
+            <div class="card-grid">
+
+                <div class="tool-card disabled">
+                    <div class="icon">👤</div>
+                    <h4>Profile</h4>
+                    <span>Version 2</span>
+                </div>
+
+                <div class="tool-card disabled">
+                    <div class="icon">⚙️</div>
+                    <h4>Settings</h4>
+                    <span>Version 2</span>
+                </div>
+
+                <div class="tool-card disabled">
+                    <div class="icon">❓</div>
+                    <h4>Help Center</h4>
+                    <span>Version 2</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Beta Card -->
+
+        <section class="beta-card">
+
+            <h3>
+                🚀 BeginToCreate Beta v1.0
+            </h3>
+
+            <p>
+
+                Thank you for being one of our first creators.
+
+                Your feedback helps us build a better AI platform for everyone.
+
+            </p>
+
+            <div class="plan">
+
+                Free Plan
+
+            </div>
+
+        </section>
+
+        <!-- Logout -->
+
+        <button id="logout-btn">
+
+            Logout
+
+        </button>
 
     </main>
+
+    <script src="js/dashboard.js"></script>
 
 </body>
 

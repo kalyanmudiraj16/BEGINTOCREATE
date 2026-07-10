@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login | BeginToCreate</title>
+    <title>Create Account | BeginToCreate</title>
+
     <link rel="stylesheet" href="login.css">
 </head>
 
@@ -14,30 +15,24 @@
         <source src="bg.mp4" type="video/mp4">
     </video>
 
-    <!-- Dark Overlay -->
     <div class="overlay"></div>
 
-    <!-- Login Card -->
     <main class="login-container">
 
-        <form class="login-card">
+        <form class="login-card" id="signupForm">
 
             <h1 class="logo">BEGINTOCREATE</h1>
 
-            <p>
-                Sign in to continue creating AI-powered viral reels.
-            </p>
-                        <div class="input-box">
-                <label for="full name">Full Name</label>
-                <input
-                    type="name "
-                    id="full name"
-                    placeholder="Enter your name"
-                    required
-                >
-            </div>
+            <p>Create your free account</p>
 
-            <!-- Email -->
+            <div class="input-box">
+                <label for="fullName">Full Name</label>
+                <input
+                    type="text"
+                    id="fullName"
+                    placeholder="Enter your full name"
+                    required>
+            </div>
 
             <div class="input-box">
                 <label for="email">Email</label>
@@ -45,11 +40,8 @@
                     type="email"
                     id="email"
                     placeholder="Enter your email"
-                    required
-                >
+                    required>
             </div>
-
-            <!-- Password -->
 
             <div class="input-box">
                 <label for="password">Password</label>
@@ -57,28 +49,32 @@
                     type="password"
                     id="password"
                     placeholder="Enter your password"
-                    required
-                >
+                    required>
             </div>
+
             <div class="input-box">
-                <label for="confirm password">Confirm Password</label>
+                <label for="confirmPassword">Confirm Password</label>
                 <input
                     type="password"
-                    id="password"
-                    placeholder="Enter your password"
-                    required
-                >
+                    id="confirmPassword"
+                    placeholder="Confirm your password"
+                    required>
             </div>
+
             <button type="submit" class="login-btn">
                 Create Account
             </button>
-                        <a href="#" class="forgot">
-                Already Have An Account? Login ....
+
+            <a href="login.html" class="forgot">
+                Already have an account? Login
             </a>
-            
+
         </form>
 
     </main>
+
+    <!-- IMPORTANT -->
+    <script src="js/signup.js"></script>
 
 </body>
 </html>

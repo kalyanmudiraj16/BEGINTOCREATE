@@ -1,86 +1,238 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>BeginToCreate | AI Caption Generator</title>
+
     <link rel="stylesheet" href="captiongenerator.css">
+
 </head>
+
+
 <body>
 
-    <!-- Background Video -->
-    <video class="bg-video" autoplay muted loop playsinline>
-        <source src="bg.mp4" type="video/mp4">
-    </video>
 
-    <!-- Navbar -->
-    <header>
-        <nav class="navbar">
+<!-- Background Video -->
 
-            <h1 class="logo">BEGINTOCREATE</h1>
+<video class="bg-video" autoplay muted loop playsinline>
 
-            <ul class="nav-links">
-                <li><a href="#">Home</a></li>
-                <li><a href="#">Features</a></li>
-                <li><a href="#">Pricing</a></li>
-                <li><a href="#">Contact</a></li>
-            </ul>
+    <source src="bg.mp4" type="video/mp4">
 
-            <button class="btn-nav">Get Started</button>
+</video>
 
-        </nav>
-    </header>
 
-    <!-- Hero -->
-    <section class="hero">
 
-        <div class="glass-card">
+<!-- Navbar -->
 
-            <h1>AI Caption Generator</h1>
+<header>
 
-            <p>Create engaging captions for Instagram, Facebook, YouTube and more.</p>
+<nav class="navbar">
 
-            <label>Describe Your Post</label>
 
-            <textarea placeholder="Example: A sunset photo at the beach with friends..."></textarea>
+<h1 class="logo">
+BEGINTOCREATE
+</h1>
 
-            <div class="options">
 
-                <div class="option-group">
 
-                    <h3>Platform</h3>
+<ul class="nav-links">
 
-                    <div class="chips">
-                        <button>Instagram</button>
-                        <button>Facebook</button>
-                        <button>LinkedIn</button>
-                        <button>YouTube</button>
-                    </div>
+<li>
+<a href="dashboard.html">Home</a>
+</li>
 
-                </div>
+<li>
+<a href="#">Features</a>
+</li>
 
-                <div class="option-group">
+<li>
+<a href="#">Pricing</a>
+</li>
 
-                    <h3>Tone</h3>
+<li>
+<a href="#">Contact</a>
+</li>
 
-                    <div class="chips">
-                        <button>Funny</button>
-                        <button>Professional</button>
-                        <button>Inspirational</button>
-                        <button>Casual</button>
-                    </div>
+</ul>
 
-                </div>
 
-            </div>
 
-            <button class="create-btn">
-                Generate Caption
-            </button>
+<button class="btn-nav" onclick="window.location.href='dashboard.html'">
 
-        </div>
+Dashboard
 
-    </section>
+</button>
+
+
+</nav>
+
+</header>
+
+
+
+
+
+
+<!-- Hero -->
+
+<section class="hero">
+
+
+<div class="glass-card">
+
+
+
+<h1>
+AI Caption Generator
+</h1>
+
+
+
+<p>
+Create engaging captions for Instagram, Facebook, YouTube and more.
+</p>
+
+
+
+
+
+<label>
+Describe Your Post
+</label>
+
+
+<textarea 
+id="post-description"
+placeholder="Example: A sunset photo at the beach with friends...">
+</textarea>
+
+
+
+
+
+
+<div class="options">
+
+
+<div class="option-group">
+
+
+<h3>
+Platform
+</h3>
+
+
+<div class="chips">
+
+<button class="active">
+Instagram
+</button>
+
+<button>
+Facebook
+</button>
+
+<button>
+LinkedIn
+</button>
+
+<button>
+YouTube
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="option-group">
+
+
+<h3>
+Tone
+</h3>
+
+
+<div class="chips">
+
+<button class="active">
+Funny
+</button>
+
+<button>
+Professional
+</button>
+
+<button>
+Inspirational
+</button>
+
+<button>
+Casual
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+<button class="create-btn" id="generate-btn">
+
+Generate Caption
+
+</button>
+
+
+
+
+
+
+
+<div id="result-box">
+
+
+</div>
+
+
+
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<script src="js/captiongenerator.js"></script>
+
 
 </body>
+
+
 </html>
