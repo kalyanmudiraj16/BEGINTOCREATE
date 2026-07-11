@@ -15,7 +15,7 @@ signupForm.addEventListener("submit", async (e) => {
 
     try {
 
-        const response = await fetch("http://localhost:5000/api/auth/signup", {
+        const response = await fetch("/api/auth/signup", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
@@ -33,7 +33,7 @@ signupForm.addEventListener("submit", async (e) => {
 
             alert("✅ Account created successfully!");
 
-            window.location.href = "login.html";
+            window.location.href = "/login";
 
         } else {
 
@@ -44,6 +44,7 @@ signupForm.addEventListener("submit", async (e) => {
     } catch (error) {
 
         console.error(error);
+
         alert("❌ Unable to connect to the server.");
 
     }

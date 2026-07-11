@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -15,6 +16,7 @@
         <source src="bg.mp4" type="video/mp4">
     </video>
 
+    <!-- Overlay -->
     <div class="overlay"></div>
 
     <main class="login-container">
@@ -23,7 +25,9 @@
 
             <h1 class="logo">BEGINTOCREATE</h1>
 
-            <p>Create your free account</p>
+            <h2>Create Your Account</h2>
+
+            <p>Start creating AI-powered content today.</p>
 
             <div class="input-box">
                 <label for="fullName">Full Name</label>
@@ -65,16 +69,23 @@
                 Create Account
             </button>
 
-            <a href="login.html" class="forgot">
+            <div class="divider">
+                <span>OR</span>
+            </div>
+
+            <button
+                type="button"
+                class="signup-btn"
+                onclick="window.location.href='/login'">
                 Already have an account? Login
-            </a>
+            </button>
 
         </form>
 
     </main>
 
-    <!-- IMPORTANT -->
     <script src="js/signup.js"></script>
 
 </body>
+
 </html>

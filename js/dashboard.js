@@ -19,7 +19,7 @@ if (user) {
 const logoutButton = document.getElementById("logout-btn");
 
 if (logoutButton) {
-    logoutButton.addEventListener("click", function () {
+    logoutButton.addEventListener("click", () => {
         localStorage.removeItem("token");
         localStorage.removeItem("user");
 
