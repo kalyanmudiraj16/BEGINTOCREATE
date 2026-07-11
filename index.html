@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BeginToCreate | AI Reel Generator</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -23,58 +24,34 @@
 
             <ul class="nav-links">
 
-                <!-- Home -->
-
                 <li class="dropdown">
-
                     <a href="#">Home ▾</a>
 
                     <ul class="dropdown-content">
-
                         <li><a href="#about">About BeginToCreate</a></li>
-
                         <li><a href="#mission">Our Mission</a></li>
-
                         <li><a href="#start">Get Started</a></li>
-
                     </ul>
-
                 </li>
 
-                <!-- Features -->
-
                 <li class="dropdown">
-
                     <a href="#">Features ▾</a>
 
                     <ul class="dropdown-content">
-
-                        <li><a href="#">🎬 AI Reel Generator</a></li>
-
-                        <li><a href="#">📝 AI Script Generator</a></li>
-
-                        <li><a href="#">📢 AI Caption Generator</a></li>
-
+                        <li><a href="/dashboard">🎬 AI Reel Generator</a></li>
+                        <li><a href="/dashboard">📝 AI Script Generator</a></li>
+                        <li><a href="/dashboard">📢 AI Caption Generator</a></li>
                     </ul>
-
                 </li>
 
-                <!-- Contact -->
-
                 <li class="dropdown">
-
                     <a href="#">Contact ▾</a>
 
                     <ul class="dropdown-content">
-
                         <li><a href="#">📧 Email</a></li>
-
                         <li><a href="#">📱 Instagram</a></li>
-
                         <li><a href="#">💼 LinkedIn</a></li>
-
                     </ul>
-
                 </li>
 
             </ul>
@@ -83,13 +60,15 @@
 
             <div class="profile-dropdown">
 
-                <button class="profile-btn">
-                    👤 John Doe ▼
+                <button class="profile-btn" id="profileBtn">
+                    👤 Account ▼
                 </button>
 
                 <div class="dropdown-content profile-menu">
 
-                    <a href="logout.html">Logout</a>
+                    <a href="/dashboard">Dashboard</a>
+
+                    <a href="#" id="logoutBtn">Logout</a>
 
                 </div>
 
@@ -113,8 +92,13 @@
 
             <p>Turn your videos into upload-ready AI reels.</p>
 
-            <button class="btn btn-primary" id="start">
+            <button
+                class="btn btn-primary"
+                id="start"
+                onclick="window.location.href='/dashboard'">
+
                 Create Your First Reel
+
             </button>
 
         </section>
@@ -145,6 +129,23 @@
         </p>
 
     </section>
+
+    <script>
+
+        const logoutBtn = document.getElementById("logoutBtn");
+
+        logoutBtn.addEventListener("click", function(e){
+
+            e.preventDefault();
+
+            localStorage.removeItem("token");
+            localStorage.removeItem("user");
+
+            window.location.href="/login";
+
+        });
+
+    </script>
 
 </body>
 </html>
