@@ -1,50 +1,64 @@
-console.log("==================================");
-console.log("THIS IS THE REAL SERVER.JS");
-console.log("__dirname =", __dirname);
-console.log("==================================");
-
 const express = require("express");
 const mongoose = require("mongoose");
 const dotenv = require("dotenv");
 const cors = require("cors");
+const path = require("path");
 
 dotenv.config();
 
 const app = express();
 
+// Middleware
 app.use(cors());
 app.use(express.json());
 
-// Import Routes
+// Serve frontend files
+app.use(express.static(path.join(__dirname, "..")));
+
+// Routes
 const authRoutes = require("./routes/authRoutes");
+app.use("/api/auth", authRoutes);
 
 // Home Route
 app.get("/", (req, res) => {
-    res.send("HOME WORKING");
+    res.sendFile(path.join(__dirname, "..", "index.html"));
+});
+
+// Login Page
+app.get("/login", (req, res) => {
+    res.sendFile(path.join(__dirname, "..", "login.html"));
+});
+
+// Signup Page
+app.get("/signup", (req, res) => {
+    res.sendFile(path.join(__dirname, "..", "signup.html"));
+});
+
+// Dashboard Page
+app.get("/dashboard", (req, res) => {
+    res.sendFile(path.join(__dirname, "..", "dashboard.html"));
 });
 
 // Test Route
 app.get("/api/test", (req, res) => {
     res.json({
         success: true,
-        message: "API TEST WORKING"
+        message: "API WORKING"
     });
 });
 
-// Auth Routes
-app.use("/api/auth", authRoutes);
+// Connect MongoDB
+mongoose
+    .connect(process.env.MONGODB_URI)
+    .then(() => {
+        console.log("✅ MongoDB Connected");
 
-// MongoDB Connection
-mongoose.connect(process.env.MONGODB_URI)
-.then(() => {
-
-    console.log("✅ MongoDB Connected");
-
-    app.listen(5000, () => {
-        console.log("🚀 Server started on port 5000");
+        app.listen(5000, () => {
+            console.log("🚀 Server running on port 5000");
+            console.log("🌐 http://localhost:5000");
+        });
+    })
+    .catch((err) => {
+        console.error("❌ MongoDB Connection Error");
+        console.error(err);
     });
-
-})
-.catch((err) => {
-    console.log(err);
-});
