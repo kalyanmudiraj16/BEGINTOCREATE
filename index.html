@@ -1,21 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BeginToCreate | AI Reel Generator</title>
+
+    <title>BeginToCreate | AI Reel Generator & AI Script Generator</title>
+
+    <meta name="description"
+        content="BeginToCreate is an AI-powered platform that helps creators generate AI Reels, AI Scripts and AI Captions for Instagram Reels, YouTube Shorts and social media content.">
+
+    <meta name="keywords"
+        content="AI Reel Generator, AI Script Generator, AI Caption Generator, Instagram Reels AI, YouTube Shorts AI, AI Content Creator, BeginToCreate">
+
+    <meta name="author" content="BeginToCreate">
+
+    <meta name="robots" content="index, follow">
+
+    <link rel="canonical" href="https://begintocreate-api.onrender.com/">
+
+    <!-- Open Graph -->
+
+    <meta property="og:title" content="BeginToCreate | AI Reel Generator">
+    <meta property="og:description"
+        content="Create AI Reels, AI Scripts and AI Captions in seconds with BeginToCreate.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://begintocreate-api.onrender.com/">
+
+    <!-- Twitter -->
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="BeginToCreate | AI Reel Generator">
+    <meta name="twitter:description"
+        content="Create AI Reels, AI Scripts and AI Captions in seconds.">
 
     <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>
 
     <!-- Background Video -->
+
     <video class="bg-video" autoplay muted loop playsinline>
         <source src="bg.mp4" type="video/mp4">
     </video>
 
     <!-- Header -->
+
     <header>
 
         <nav class="navbar">
@@ -25,38 +58,48 @@
             <ul class="nav-links">
 
                 <li class="dropdown">
+
                     <a href="#">Home ▾</a>
 
                     <ul class="dropdown-content">
+
                         <li><a href="#about">About BeginToCreate</a></li>
                         <li><a href="#mission">Our Mission</a></li>
                         <li><a href="#start">Get Started</a></li>
+
                     </ul>
+
                 </li>
 
                 <li class="dropdown">
+
                     <a href="#">Features ▾</a>
 
                     <ul class="dropdown-content">
+
                         <li><a href="/dashboard">🎬 AI Reel Generator</a></li>
                         <li><a href="/dashboard">📝 AI Script Generator</a></li>
                         <li><a href="/dashboard">📢 AI Caption Generator</a></li>
+
                     </ul>
+
                 </li>
 
                 <li class="dropdown">
+
                     <a href="#">Contact ▾</a>
 
                     <ul class="dropdown-content">
+
                         <li><a href="#">📧 Email</a></li>
                         <li><a href="#">📱 Instagram</a></li>
                         <li><a href="#">💼 LinkedIn</a></li>
+
                     </ul>
+
                 </li>
 
             </ul>
-
-            <!-- Profile -->
 
             <div class="profile-dropdown">
 
@@ -90,7 +133,10 @@
 
             <p>Generate. Guide. Grow.</p>
 
-            <p>Turn your videos into upload-ready AI reels.</p>
+            <p>
+                Generate AI Reels, AI Scripts and AI Captions for Instagram Reels,
+                YouTube Shorts and social media content in seconds.
+            </p>
 
             <button
                 class="btn btn-primary"
@@ -112,8 +158,12 @@
         <h2>About BeginToCreate</h2>
 
         <p>
-            BeginToCreate is an AI-powered platform that helps creators,
-            influencers and businesses create professional content in seconds.
+
+            BeginToCreate is an AI-powered platform designed for creators,
+            influencers and businesses. Generate professional AI Reels,
+            AI Scripts and AI Captions for Instagram Reels, YouTube Shorts
+            and every social media platform in just a few clicks.
+
         </p>
 
     </section>
@@ -125,7 +175,11 @@
         <h2>Our Mission</h2>
 
         <p>
-            Empower everyone to create amazing AI-powered content with ease.
+
+            Our mission is to help every creator grow faster using powerful AI tools.
+            Whether you're creating Instagram Reels, YouTube Shorts or viral videos,
+            BeginToCreate helps you generate high-quality content quickly and easily.
+
         </p>
 
     </section>
@@ -134,18 +188,19 @@
 
         const logoutBtn = document.getElementById("logoutBtn");
 
-        logoutBtn.addEventListener("click", function(e){
+        logoutBtn.addEventListener("click", function (e) {
 
             e.preventDefault();
 
             localStorage.removeItem("token");
             localStorage.removeItem("user");
 
-            window.location.href="/login";
+            window.location.href = "/login";
 
         });
 
     </script>
 
 </body>
+
 </html>
